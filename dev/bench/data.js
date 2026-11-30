@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795451695360,
+  "lastUpdate": 1796059835438,
   "repoUrl": "https://github.com/ahbarnett/treeweave",
   "entries": {
     "treeweave batch eval": [
@@ -1470,6 +1470,76 @@ window.BENCHMARK_DATA = {
             "value": 0.000850305888888889,
             "unit": "s/batch",
             "extra": "MdAPE=0.00179508806750949; batch=65536 pts/call"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Alex Barnett",
+            "username": "ahbarnett",
+            "email": "abarnett@flatironinstitute.org"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "3053fbff9ca289afc6d1f86ce327d4b644a95418",
+          "message": "Merge branch 'DiamonDinoia:main' into main",
+          "timestamp": "2026-07-02T22:02:13Z",
+          "url": "https://github.com/ahbarnett/treeweave/commit/3053fbff9ca289afc6d1f86ce327d4b644a95418"
+        },
+        "date": 1796059834690,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "eval/1d/runge/f64",
+            "value": 0.000550250888888889,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00392535943910564; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/1d/runge-deep/f64",
+            "value": 0.0010490308,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00591212527217704; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/1d/runge-deep/f32",
+            "value": 0.000610094222222222,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00180863301608212; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/2d/bump/f64",
+            "value": 0.001126183125,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.013244943736824; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/3d/smooth/f64",
+            "value": 0.00190614566666667,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00429094627196457; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/2d/bump-deep/f64",
+            "value": 0.00551925211111111,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.0295171840190705; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/3d/smooth-deep/f64",
+            "value": 0.0176562448888889,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00423008296885375; batch=65536 pts/call"
+          },
+          {
+            "name": "eval/2d->3d/vector/f64",
+            "value": 0.00107974625,
+            "unit": "s/batch",
+            "extra": "MdAPE=0.00468552466214156; batch=65536 pts/call"
           }
         ]
       }
